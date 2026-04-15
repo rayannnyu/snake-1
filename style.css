@@ -1,0 +1,46 @@
+[data-theme="dark"] { --bg: #000; --txt: #0f0; --accent: #0f0; }
+[data-theme="red-dark"] { --bg: #000; --txt: #f00; --accent: #f00; }
+[data-theme="light"] { --bg: #fff; --txt: #222; --accent: #007bff; }
+
+body {
+    background-color: var(--bg);
+    color: var(--txt);
+    font-family: 'Courier New', monospace;
+    margin: 0;
+    overflow: hidden; /* Empêche le scroll pour l'effet téléphone */
+}
+
+/* Horloge style téléphone */
+#status-bar {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    color: var(--txt);
+}
+
+nav {
+    margin-top: 40px; /* Espace pour l'heure */
+    display: flex; justify-content: center; gap: 10px;
+    padding: 10px; border-bottom: 2px solid var(--accent);
+}
+
+button, select {
+    background: transparent; color: var(--txt);
+    border: 1px solid var(--accent); padding: 10px; cursor: pointer;
+}
+
+.content-section { padding: 20px; text-align: center; }
+
+/* Style du Jeu */
+#game-container { margin-top: 10px; }
+canvas {
+    border: 2px solid var(--accent);
+    background-color: #050505;
+    display: block;
+    margin: 10px auto;
+    max-width: 90vw;
+}
+#score-container { font-size: 1.5rem; margin-bottom: 5px; }

@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>snake_game_V1</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="status-bar">
+        <span id="digital-clock">00:00:00</span>
+    </div>
+
+    <nav>
+        <button onclick="showSection('jeux')" id="nav-jeux">Jeux</button>
+        <button onclick="showSection('parametres')" id="nav-settings">Paramètres</button>
+    </nav>
+
+    <main>
+        <section id="jeux" class="content-section">
+            <h1 id="title-jeux">Snake Game</h1>
+            <div id="game-container">
+                <div id="score-container">Score: <span id="score-val">0</span> | Record: <span id="high-score-val">0</span></div>
+                <canvas id="snakeGame" width="400" height="400"></canvas>
+                <br>
+                <button onclick="startGame()" id="btn-start">Démarrer / Reset</button>
+            </div>
+        </section>
+
+        <section id="parametres" class="content-section" style="display:none;">
+            <h1 id="title-settings">Paramètres</h1>
+            <div class="setting-item">
+                <h3 id="label-theme">Thème</h3>
+                <select id="theme-select" onchange="changeTheme()">
+                    <option value="dark">Sombre (Vert)</option>
+                    <option value="red-dark">Alerte (Rouge)</option>
+                    <option value="light">Clair</option>
+                </select>
+            </div>
+            <div class="setting-item">
+                <h3 id="label-lang">Langue</h3>
+                <select id="lang-select" onchange="changeLanguage()">
+                    <option value="fr">Français</option>
+                    <option value="en">English</option>
+                </select>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
